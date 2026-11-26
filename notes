@@ -1,0 +1,22 @@
+Please make automation test for this Gherkin Scenario, the URL will be https://samosirgo.web.id/
+
+GIVEN user is on Beranda
+WHEN user clicks on Jelajah page
+THEN user search Pulau Tao
+AND user click Heart icon on Pulau Tao place's card
+AND heart icon change from white to red color
+THEN user click on Tersimpan page
+AND Pulau Tao place's card already saved on Tersimpan page
+
+
+Please make a structural folder frontend automation test that contains:
+1. Features Folder: Gherkin Scenario
+2. Steps Folder: line of code for each Gherkin Scenario text
+3. pages Folder: store the element that will be use in this folder
+
+Please utilized the playwright MCP that already installed.
+
+Also please install all any  thing that needed to run the automation test on browser and make it also can run using tagging
+
+
+

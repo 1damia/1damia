@@ -1,0 +1,15 @@
+{
+  "name": "samosirgo-frontend-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tagged Playwright and Gherkin browser tests for SamosirGo",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:smoke": "cucumber-js --tags @smoke",
+    "test:tag": "cucumber-js --tags"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "12.9.0",
+    "playwright": "^1.56.1"
+  }
+}
